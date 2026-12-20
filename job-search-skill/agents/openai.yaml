@@ -1,0 +1,4 @@
+interface:
+  display_name: 求职 Agent
+  short_description: 先优化原始简历，再按岗位写招呼语，审核后导出简历并练习面试
+  default_prompt: 请使用 $job-search-skill 帮我求职，从原始简历开始，每个阶段等我确认。
