@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env*
+.venv/
+private/
+output/
+*.pdf
+*.doc*
+*.png
+*.jpg
+*.webp
+*.html
+!job-search-skill/assets/resume-template.html
+*.csv
+*.xlsx
